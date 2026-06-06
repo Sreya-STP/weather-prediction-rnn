@@ -42,7 +42,7 @@ Target Variable:
 ---
 
 ## Model Architecture
-
+'''text
 Input Sequence (7 Days)
         ↓
 LSTM Layer (64 Units)
@@ -50,7 +50,7 @@ LSTM Layer (64 Units)
 Dense Layer (1 Unit)
         ↓
 Predicted Mean Temperature
-
+'''
 ---
 
 ## Data Preprocessing
